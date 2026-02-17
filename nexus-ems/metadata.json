@@ -1,0 +1,5 @@
+{
+  "name": "Nexus EMS",
+  "description": "A production-grade Employee Management System featuring Role-Based Access Control, Attendance Tracking, Leave Management, and Payroll Analytics.",
+  "requestFramePermissions": []
+}
